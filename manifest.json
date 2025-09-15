@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Rogers Bank Current Transactions",
+  "version": "1.0",
+  "description": "Adds a 'Current Transactions' option to the month select dropdown on Rogers Bank transactions page",
+  "permissions": ["activeTab", "declarativeNetRequest"],
+  "host_permissions": [
+    "https://selfserve.rogersbank.com/*",
+    "https://selfserve.apis.rogersbank.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://selfserve.rogersbank.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "current_transaction_redirect.json"
+      }
+    ]
+  },
+  "icons": {}
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://selfserve.apis.rogersbank.com/corebank/v1/account/\\1/customer/\\2/activity?cycleStartDate=\\3"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https://selfserve\\.apis\\.rogersbank\\.com/corebank/v1/account/([0-9]+)/customer/([0-9]+)/activity\\?cycleStartDate=ext-current-transactions(&.*)?",
+      "resourceTypes": ["xmlhttprequest"]
+    }
+  }
+]
