@@ -1,3 +1,8 @@
+
+Rogers has since re-added this feature.
+
+----
+
 Rogers Bank recently redesigned their web interface, removing the ability to download current transactions. This is a chrome extension to add that back.
 
 ## Security / How this extension works
